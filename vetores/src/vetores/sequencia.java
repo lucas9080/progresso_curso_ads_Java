@@ -38,7 +38,7 @@ public class sequencia {
 			//guarda todos os números na sequencia
 			 numSeqReal = cod.nextInt();
 			 
-			 adicao = numList[i] + 1;	
+			 
 			 
 		}
 		
