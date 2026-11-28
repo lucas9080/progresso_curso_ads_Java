@@ -23,14 +23,14 @@ public class ex01 {
 		
 		
 		
-		
 		for(int i = 0; i < valores.length; i++) {
-			
-			
 			valores[i] = 999;
-			System.out.println("Posição arrays: "+ i + " - "+ valores[i]);
+			System.out.println(valores[i]);
+			
+			
 		}
 		
-
+		System.out.println(valores[2]);
+		
 	}
 }
