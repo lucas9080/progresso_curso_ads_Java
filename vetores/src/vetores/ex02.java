@@ -16,29 +16,21 @@ import java.util.*;
 
 public class ex02 {
 
-	public static void main(String[] args) {
+	public static void main(String[] args) {                                    
 		// TODO Auto-generated method stub
 		
+		Scanner cod = new Scanner(System.in);
 		
-		int num[] = new int[10];
+		int[] pos = new int[10];
 		
-		
-		for(int i = 0; i < 10; i++) {
+		for(int i = 0; i < pos.length; i++) {
 			
+			int result = i + 1;
+			pos[i] = result + pos[i];	
 			
+			System.out.println(pos[i] * 5);	
 			
-			for(int calc = 0; calc < 10; calc++) {
-				num[i] = 5 * i;
-			}
-			
-			
-			System.out.println(num[i] + 5);
-		
 		}
-		
-		
-		
-		
 
 	}
 
